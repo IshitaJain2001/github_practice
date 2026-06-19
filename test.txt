@@ -1,0 +1,31 @@
+1. np.arange() and np.linspace()  (3)
+2. write a dictionary comprehension , to get a list of squared keys of dictionary.
+ {
+    1:1,
+    2:2,
+    3:3,
+    4:4
+ } => [1,4,9,16]   -2
+ 3. for a list return the list only with those elements who are even numbers and also divisible by 3 
+ [1,2,3,4,5,6,7,8,9,12] (list comporehension)  (2)
+ 4. write lamda function which takes 2 parameters , return a*b (2)
+ 5. write a numpy array and reshape it (3,2)   (1)
+ 6. calculate standard deviation (do not use built in method) [10,20,30,40]   (5)
+ 7.  calculate determinant for an array 1
+ 8. transpose an array (1)
+ 9. define intersection , union and difference in sets ? define what sets are and their difference from list . (3)
+
+
+chandan -0 (sounds like excuse , has given 0 tests as of now  )
+harshit -0 (no information)
+kashish -0 (no information)
+Ishant -0 (informed )
+arjun -0(no information)
+gaurika -0(no information)
+arman - (will give test later , on leaves )
+piyush -0 (no information)
+ritika - 10.5/20
+mohd saifi -2/20
+chanchal -3/20
+gaurav - 4.5 /20
+shivam - 0/20 (not attending classes since very long )
